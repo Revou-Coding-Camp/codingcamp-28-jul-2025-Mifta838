@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas RepoU / Mifta Maftahudin</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header
+      class="main-header flex items-center justify-between p-[16px] bg-gradient-to-r from-blue-500 to-purple-500 text-white shadow-lg"
+    >
+      <div class="flex items-center gap-4">
+        <img
+          src="assets/logo.jpeg"
+          alt="Logo Mifta"
+          class="rounded-full h-[60px] w-[60px] border-4 border-white shadow-md"
+        />
+        <span class="text-2xl font-bold tracking-wide">Mifta Maftahudin</span>
+      </div>
+      <nav class="flex gap-4">
+        <a
+          class="hover:bg-white hover:text-blue-600 transition px-4 py-2 rounded"
+          href="#home"
+          >Home</a
+        >
+        <a
+          class="hover:bg-white hover:text-blue-600 transition px-4 py-2 rounded"
+          href="#our-profile"
+          >Our Profile</a
+        >
+        <a
+          class="hover:bg-white hover:text-blue-600 transition px-4 py-2 rounded"
+          href="#portofolio"
+          >Portofolio</a
+        >
+        <a
+          class="hover:bg-white hover:text-blue-600 transition px-4 py-2 rounded"
+          href="#message-us"
+          >Message Us</a
+        >
+      </nav>
+    </header>
+
+    <main>
+      <section
+        class="p-8 flex flex-col md:flex-row items-center justify-between bg-gradient-to-r from-blue-100 to-purple-100 min-h-[350px]"
+        id="home"
+      >
+        <div class="flex-1">
+          <h1 class="text-4xl font-extrabold mb-4">
+            Welcome <span id="welcome-speach" class="text-blue-600"></span> to
+            <span class="text-purple-600">Mini Project</span>
+          </h1>
+          <p class="text-lg mb-6">
+            Your one-stop solution for all your coding needs. Explore our
+            profile, portfolio, and get in touch!
+          </p>
+          <a
+            href="#portofolio"
+            class="inline-block bg-blue-600 text-white px-6 py-2 rounded shadow hover:bg-blue-700 transition"
+            >See Portfolio</a
+          >
+        </div>
+        <div class="flex-1 flex justify-center">
+          <img
+            src="assets/logo.jpeg"
+            alt="Banner"
+            class="rounded-2xl shadow-lg w-[300px] h-[300px] object-cover"
+          />
+        </div>
+      </section>
+
+      <section class="min-h-[300px] p-8 bg-white" id="our-profile">
+        <h2 class="text-3xl font-bold mb-4 text-blue-700 text-center">
+          Our Profile
+        </h2>
+        <p class="text-lg mb-6">
+          Kami adalah tim kreatif yang siap membantu Anda membangun solusi
+          digital terbaik. Berpengalaman di bidang web development, UI/UX, dan
+          teknologi terkini.
+        </p>
+        <ul class="list-disc pl-6 text-gray-700">
+          <li>Web & Mobile Development</li>
+          <li>UI/UX Design</li>
+          <li>Consulting & Training</li>
+        </ul>
+      </section>
+
+      <section class="min-h-[300px] p-8 bg-gray-50" id="portofolio">
+        <h2 class="text-3xl font-bold mb-8 text-blue-700">Portofolio</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div
+            class="bg-white rounded-xl shadow-md p-4 flex flex-col items-center"
+          >
+            <img
+              src="assets/oprasi.jpeg"
+              alt="Project 1"
+              class="rounded mb-2"
+            />
+            <h3 class="font-semibold text-lg mb-1">Project Website A</h3>
+            <p class="text-sm text-gray-600 mb-2">
+              Landing page modern untuk startup teknologi.
+            </p>
+            <a href="#" class="text-blue-600 hover:underline">Lihat Detail</a>
+          </div>
+          <div
+            class="bg-white rounded-xl shadow-md p-4 flex flex-col items-center"
+          >
+            <img src="assets/baca.jpeg" alt="Project 2" class="rounded mb-2" />
+            <h3 class="font-semibold text-lg mb-1">Aplikasi Mobile B</h3>
+            <p class="text-sm text-gray-600 mb-2">
+              Aplikasi mobile untuk manajemen tugas harian.
+            </p>
+            <a href="#" class="text-blue-600 hover:underline">Lihat Detail</a>
+          </div>
+          <div
+            class="bg-white rounded-xl shadow-md p-4 flex flex-col items-center"
+          >
+            <img src="assets/jahit.jpeg" alt="Project 3" class="rounded mb-2" />
+            <h3 class="font-semibold text-lg mb-1">UI/UX Design C</h3>
+            <p class="text-sm text-gray-600 mb-2">
+              Desain antarmuka aplikasi keuangan modern.
+            </p>
+            <a href="#" class="text-blue-600 hover:underline">Lihat Detail</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="min-h-[300px] p-8 bg-white" id="message-us">
+        <h2 class="text-3xl font-bold mb-4 text-blue-700 text-center">
+          Message Us
+        </h2>
+        <p class="text-lg mb-6 text-center">
+          Tinggalkan pesan atau pertanyaan Anda, kami akan segera menghubungi
+          Anda kembali.
+        </p>
+        <div class="flex flex-col md:flex-row gap-6">
+          <form class="flex-1 bg-gray-50 rounded-xl shadow-md p-6">
+            <label for="name" class="block mb-2 font-semibold">Name:</label>
+            <input
+              class="border rounded px-4 py-2 w-full mb-4"
+              type="text"
+              id="name-input"
+              name="name"
+              required
+            />
+
+            <label for="email" class="block mb-2 font-semibold">Email:</label>
+            <input
+              class="border rounded px-4 py-2 w-full mb-4"
+              type="email"
+              id="email-input"
+              name="email"
+              required
+            />
+
+            <label for="phone" class="block mb-2 font-semibold"
+              >Phone Number:</label
+            >
+            <input
+              class="border rounded px-4 py-2 w-full mb-4"
+              type="tel"
+              id="phone-input"
+              name="phone"
+            />
+
+            <label for="message" class="block mb-2 font-semibold"
+              >Message:</label
+            >
+            <textarea
+              class="border rounded px-4 py-2 w-full mb-4"
+              id="message-input"
+              name="message"
+              rows="4"
+              required
+            ></textarea>
+
+            <button
+              class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition w-full"
+              type="button"
+              onclick="validateForm()"
+            >
+              Send Message
+            </button>
+          </form>
+          <aside
+            class="flex-1 bg-blue-100 rounded-xl shadow-md p-6 flex items-center justify-center"
+          >
+            <p id="result-form" class="text-lg font-semibold text-blue-700"></p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="text-center p-6 bg-gradient-to-r from-blue-500 to-purple-500 text-white mt-8"
+    >
+      <p class="text-sm">&copy; 2025 Mifta Maftahudin, Mini Project RevoU</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
